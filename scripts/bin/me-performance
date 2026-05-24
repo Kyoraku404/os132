@@ -1,0 +1,26 @@
+#!/bin/bash
+MODE="${1:-balanced}"
+case "$MODE" in
+  performance)
+    for g in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do
+      echo performance > "$g" 2>/dev/null || true
+    done
+    sysctl -w vm.swappiness=5
+    echo "Performance mode enabled"
+    ;;
+  balanced)
+    for g in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do
+      echo schedutil > "$g" 2>/dev/null || echo powersave > "$g" 2>/dev/null || true
+    done
+    sysctl -w vm.swappiness=10
+    echo "Balanced mode enabled"
+    ;;
+  battery)
+    for g in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do
+      echo powersave > "$g" 2>/dev/null || true
+    done
+    sysctl -w vm.swappiness=20
+    echo "Battery saver enabled"
+    ;;
+  *) echo "Usage: me-performance performance|balanced|battery" ;;
+esac

@@ -1,0 +1,51 @@
+---
+componentName:  me10
+name:           ME.10 Pro
+version:        1.0
+shortVersion:   1.0
+welcomeStyleCalamares:   true
+welcomeExpandingLogo:    true
+
+strings:
+  productName:         ME.10 Pro
+  shortProductName:    ME.10
+  version:             1.0
+  shortVersion:        1.0
+  versioned:           ME.10 Pro 1.0
+  shortVersioned:      ME.10 1.0
+  bootloaderEntryName: ME.10 Pro
+  productUrl:          https://me10.os
+  supportUrl:          https://me10.os/support
+  knownIssuesUrl:      https://me10.os/issues
+  releaseNotesUrl:     https://me10.os/releases
+  donateUrl:           https://me10.os
+
+  sidebar: |
+    Install ME.10 Pro on your computer.
+    A premium Linux-based OS by Mohamed Elbouihi.
+
+  welcome:
+    - style: "label"
+      text: "Welcome to the ME.10 Pro installer."
+    - style: "label"
+      text: "This will install ME.10 Pro on your computer. Please read the partition step carefully."
+
+  finished:
+    - style: "label"
+      text: "ME.10 Pro has been installed successfully."
+    - style: "label"
+      text: "Remove the installation media and restart your computer."
+
+images:
+  productLogo:         "logo.png"
+  productIcon:         "icon.png"
+  productWelcome:      "welcome.png"
+  productBanner:       "banner.png"
+
+slideshow:             "show.qml"
+
+style:
+  SidebarBackground:   "#0a0a0f"
+  SidebarText:         "#f0f0f5"
+  SidebarTextCurrent:  "#8b5cf6"
+  SidebarBackgroundCurrent: "#1a1a28"

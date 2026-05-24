@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Settings
+Comment=ME.10 system settings
+Icon=me10-settings
+Exec=me-settings
+Terminal=false
+Type=Application
+Categories=Settings;System;
+StartupNotify=true

@@ -1,0 +1,10 @@
+[Plymouth Theme]
+Name=ME.10
+Description=ME.10 Pro boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/me10
+ScriptFile=/usr/share/plymouth/themes/me10/me10.script
+UseEndAnimation=true
+UseFirmwareBackground=false

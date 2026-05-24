@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Files
+Comment=Browse files on ME.10
+Icon=me10-files
+Exec=dolphin
+Terminal=false
+Type=Application
+Categories=System;FileManager;
+StartupNotify=true

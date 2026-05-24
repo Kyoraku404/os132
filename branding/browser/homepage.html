@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ME Browser — ME.10 Pro</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#f0f0f5;font-family:Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.logo{font-size:4rem;font-weight:800;background:linear-gradient(135deg,#3b82f6,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:#8888aa;margin:1rem 0 2rem}
+.search{width:min(600px,90vw);padding:1rem 1.5rem;border-radius:12px;border:1px solid #2a2a3d;background:rgba(26,26,40,0.85);color:#f0f0f5;font-size:1rem}
+.links{display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap;justify-content:center}
+a{color:#3b82f6;text-decoration:none;padding:0.5rem 1rem;border:1px solid #2a2a3d;border-radius:8px}
+a:hover{border-color:#8b5cf6}
+</style>
+</head>
+<body>
+<div class="logo">ME.10</div>
+<p class="sub">ME Browser — Premium web experience</p>
+<input class="search" placeholder="Search the web…" onkeydown="if(event.key==='Enter')location='https://duckduckgo.com/?q='+encodeURIComponent(this.value)">
+<div class="links">
+<a href="https://flathub.org">ME Store</a>
+<a href="file:///usr/share/doc/me10">ME Docs</a>
+<a href="#">ME Settings</a>
+<a href="https://store.steampowered.com">Gaming Center</a>
+</div>
+</body>
+</html>

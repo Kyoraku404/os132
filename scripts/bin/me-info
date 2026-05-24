@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "ME.10 Pro 1.0 (2026.05) — $(uname -m) — Kernel $(uname -r)"
+echo "Host: $(hostname) · Uptime: $(uptime -p 2>/dev/null | sed 's/up //')"
+lscpu 2>/dev/null | grep "Model name" | sed 's/Model name:/CPU:/'
+free -h 2>/dev/null | awk '/Mem:/{print "RAM: "$2" total, "$7" available"}'
+lspci 2>/dev/null | grep -E 'VGA|3D' | head -1 | sed 's/.*: /GPU: /'
+df -h / 2>/dev/null | awk 'NR==2{print "Disk: "$2" total, "$4" free ("$5" used)"}'

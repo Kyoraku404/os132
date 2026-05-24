@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Gaming Center
+Comment=ME.10 gaming dashboard
+Icon=me10-gaming
+Exec=me-gaming-center
+Terminal=false
+Type=Application
+Categories=Game;
+StartupNotify=true

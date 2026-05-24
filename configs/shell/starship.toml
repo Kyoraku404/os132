@@ -1,0 +1,21 @@
+format = """
+[░▒▓](#3b82f6)\
+[ ME.10 Pro ](bg:#8b5cf6 fg:#0a0a0f)\
+[░▒▓](#8b5cf6)\
+$directory\
+$git_branch\
+$git_status\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+style = "bold cyan"
+truncation.length = 4
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[package]
+disabled = true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Update Center
+Comment=ME.10 system updates
+Icon=me10-updates
+Exec=me-update-center
+Terminal=false
+Type=Application
+Categories=System;
+StartupNotify=true

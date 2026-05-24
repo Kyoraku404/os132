@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Security
+Comment=ME.10 security center
+Icon=me10-security
+Exec=me-security
+Terminal=false
+Type=Application
+Categories=Settings;System;
+StartupNotify=true

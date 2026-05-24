@@ -1,0 +1,30 @@
+[Icon Theme]
+Name=ME Icons
+Comment=ME.10 Pro icon theme
+Directories=16x16/actions,16x16/places,16x16/devices,16x16/apps,22x22/actions,22x22/places,22x22/apps,32x32/actions,32x32/places,32x32/apps,48x48/actions,48x48/places,48x48/apps,48x48/mimetypes,64x64/apps,64x64/places,128x128/apps,128x128/places,256x256/apps,scalable/actions,scalable/places,scalable/apps,scalable/mimetypes,scalable/devices,scalable/status
+
+[scalable/apps]
+Size=256
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/places]
+Size=256
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/actions]
+Size=256
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[48x48/apps]
+Size=48
+Type=Fixed
+
+[48x48/places]
+Size=48
+Type=Fixed

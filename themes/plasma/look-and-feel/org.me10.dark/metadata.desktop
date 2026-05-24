@@ -1,0 +1,36 @@
+[General]
+type=lookandfeel
+version=2
+author=Mohamed Elbouihi
+email=me10@local
+website=https://me10.os
+X-Plasma-API=5.0
+
+[Metadata]
+Name=ME Dark
+Comment=Default ME.10 dark theme with glass effects
+Version=1.0
+
+[Wallpaper]
+defaultWallpaperTheme=ME-Dark-Aurora
+defaultFileSuffix=.png
+defaultWidth=3840
+defaultHeight=2160
+
+[Colors]
+ForegroundNormal=240,240,245
+BackgroundNormal=10,10,15
+DecorationFocus=59,130,246
+DecorationHover=139,92,246
+ForegroundActive=255,255,255
+BackgroundActive=59,130,246
+
+[Settings]
+kdeColorScheme=ME-Dark
+widgetStyle=ME-Dark
+plasmaTheme=ME-Dark
+iconTheme=ME-Icons
+cursorTheme=ME-Cursor
+desktopLayout=org.kde.plasma.desktop
+shell=org.kde.plasma.desktop
+lookAndFeelPackage=org.me10.dark

@@ -1,0 +1,5 @@
+[SddmTheme]
+Name=ME.10
+Description=ME.10 Pro login theme
+MainScript=Main.qml
+ConfigFile=theme.conf

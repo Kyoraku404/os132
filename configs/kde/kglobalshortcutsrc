@@ -1,0 +1,49 @@
+[ActivityManager]
+_k_friendly_name=Activity Manager
+switch-to-activity-1=none,none,Switch to activity 1
+
+[kwin]
+Walk Through Windows=Alt+Tab,Alt+Tab,Walk Through Windows
+Walk Through Windows (Reverse)=Alt+Shift+Tab,Alt+Shift+Tab,Walk Through Windows (Reverse)
+Window Maximize=Meta+Up,Meta+Up,Maximize Window
+Window Maximize Vertical=none,none,Maximize Window Vertically
+Window Minimize=Meta+Down,Meta+Down,Minimize Window
+Window Move Left=Meta+Left,Meta+Left,Move Window Left
+Window Move Right=Meta+Right,Meta+Right,Move Window Right
+Window Quick Tile Bottom=Meta+Down,Meta+Down,Quick Tile Window to Bottom
+Window Quick Tile Left=Meta+Left,Meta+Left,Quick Tile Window to Left
+Window Quick Tile Right=Meta+Right,Meta+Right,Quick Tile Window to Right
+
+[org.kde.krunner.desktop]
+Run Command=Alt+F2,Alt+F2,Run Command
+Search=Meta+S,Meta+S,Search
+
+[org.kde.kwin]
+Switch One Desktop to the Left=Meta+Ctrl+Left,Meta+Ctrl+Left,Switch One Desktop to the Left
+Switch One Desktop to the Right=Meta+Ctrl+Right,Meta+Ctrl+Right,Switch One Desktop to the Right
+
+[org.kde.plasmashell]
+activate widget 0=Meta+S,Meta+S,Activate Application Launcher
+manage activities=none,none,Manage Activities
+
+[plasma]
+org.kde.plasma.kicker=Meta,Meta,Application Launcher
+
+[plasmashell]
+org.kde.plasma.kicker=Meta,Meta,Application Launcher
+
+[plasma-desktop]
+Lock Session=Meta+L,Meta+L,Lock Session
+Switch to Next Activity=none,none,Switch to Next Activity
+
+[org.kde.dolphin.desktop]
+_dolphin=Meta+E,Meta+E,Open ME Files
+
+[org.kde.konsole.desktop]
+_konsole=Meta+Return,Meta+Return,Open ME Terminal
+
+[me10]
+me-settings=Meta+I,Meta+I,Open ME Settings
+me-gaming=Meta+G,Meta+G,Open ME Gaming Center
+me-ai=Meta+A,Meta+A,Open ME AI
+me-screenshot=Meta+Shift+S,Meta+Shift+S,Screenshot

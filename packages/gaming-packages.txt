@@ -1,0 +1,28 @@
+# ME.10 Pro - Gaming stack
+steam-installer
+lutris
+# heroic: install via flatpak in live/post-install
+gamemode
+mangohud
+mangohud-config
+protonup-qt
+wine64
+wine32
+winetricks
+vulkan-tools
+mesa-vulkan-drivers
+libvulkan1
+nvidia-driver-550
+nvidia-settings
+nvidia-prime
+nvidia-utils-550
+mesa-utils
+vkcube
+gamescope
+discord
+obs-studio
+gamemode-daemon
+libgamemode0
+libgamemode0:i386
+libgamemodeauto0
+libgamemodeauto0:i386

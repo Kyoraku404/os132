@@ -1,0 +1,28 @@
+#!/bin/bash
+cat <<'EOF'
+ME.10 Pro — Command Reference
+==============================
+mefetch          Show ME.10 branded system info
+me-info          Quick system summary
+me-theme         Apply/list themes (me-theme apply "ME Dark")
+me-update        Check/install updates
+me-performance   performance | balanced | battery
+me-gaming        Gaming mode on/off/status
+me-settings      Open ME Settings
+me-gaming-center Open Gaming Center
+me-ai            Open ME AI assistant
+me-security      Open ME Security
+me-update-center Open Update Center
+
+Keyboard Shortcuts
+==================
+Super            ME Launcher
+Super+S          Search
+Super+E          ME Files
+Super+I          ME Settings
+Super+Enter      ME Terminal
+Super+G          Gaming Center
+Super+A          ME AI
+Super+L          Lock screen
+Super+Shift+S    Screenshot
+EOF

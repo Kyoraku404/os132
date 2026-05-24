@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME AI
+Comment=ME.10 AI assistant
+Icon=me10-ai
+Exec=me-ai
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=true

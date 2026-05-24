@@ -1,0 +1,34 @@
+# ME.10 Plymouth boot animation script
+Window.SetBackgroundTopColor(0.039, 0.039, 0.059);
+Window.SetBackgroundBottomColor(0.071, 0.071, 0.122);
+
+logo.image = Image("logo.png");
+logo.sprite = Sprite(logo.image);
+logo.sprite.SetX(Window.GetWidth() / 2 - logo.image.GetWidth() / 2);
+logo.sprite.SetY(Window.GetHeight() / 2 - logo.image.GetHeight() / 2 - 40);
+logo.sprite.SetOpacity(1);
+
+title = Image.Text("Starting ME.10", 1, 1, 1, 1, "Inter 28");
+title_sprite = Sprite(title);
+title_sprite.SetX(Window.GetWidth() / 2 - title.GetWidth() / 2);
+title_sprite.SetY(Window.GetHeight() / 2 + 60);
+
+spinner = Image("spinner.png");
+spinner_sprite = Sprite(spinner);
+spinner_sprite.SetX(Window.GetWidth() / 2 - spinner.GetWidth() / 2);
+spinner_sprite.SetY(Window.GetHeight() / 2 + 120);
+
+fun refresh_callback() {
+    spinner_sprite.SetX(Window.GetWidth() / 2 - spinner.GetWidth() / 2);
+    spinner_sprite.SetY(Window.GetHeight() / 2 + 120);
+    title_sprite.SetX(Window.GetWidth() / 2 - title.GetWidth() / 2);
+    logo.sprite.SetX(Window.GetWidth() / 2 - logo.image.GetWidth() / 2);
+}
+Plymouth.SetRefreshFunction(refresh_callback);
+
+angle = 0;
+fun spinner_callback() {
+    angle = angle + 30;
+    spinner_sprite.SetRotation(angle);
+}
+Plymouth.SetBootProgressFunction(spinner_callback);

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Browser
+Comment=Browse the web
+Icon=me10-browser
+Exec=firefox /usr/share/me10/homepage.html
+Terminal=false
+Type=Application
+Categories=Network;WebBrowser;
+StartupNotify=true

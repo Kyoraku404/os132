@@ -1,0 +1,7 @@
+[Icon Theme]
+Name=ME Cursor
+Comment=ME.10 Pro cursor theme
+Inherits=Adwaita
+
+[Settings]
+CursorSize=24

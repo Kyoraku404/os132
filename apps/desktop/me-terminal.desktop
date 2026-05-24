@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Terminal
+Comment=ME.10 terminal
+Icon=me10-terminal
+Exec=konsole --profile "ME Terminal"
+Terminal=false
+Type=Application
+Categories=System;TerminalEmulator;
+StartupNotify=true

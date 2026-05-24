@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ME Store
+Comment=Install and update applications
+Icon=me10-store
+Exec=discover
+Terminal=false
+Type=Application
+Categories=PackageManager;
+StartupNotify=true

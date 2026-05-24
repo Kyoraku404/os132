@@ -1,0 +1,21 @@
+Welcome to ME.10 Pro
+====================
+
+A futuristic Linux-based operating system created by Mohamed Elbouihi.
+
+ME.10 Pro combines the stability of Ubuntu LTS with a premium, gaming-ready
+desktop experience built on KDE Plasma — customized as ME Plasma.
+
+Quick Start
+-----------
+• Super key       — Open ME Launcher
+• Super + E       — ME Files
+• Super + I       — ME Settings
+• Super + G       — Gaming Center
+• me-help         — Command reference in terminal
+
+Edition: ME.10 Pro
+Version: 1.0
+Build: 2026.05
+
+Enjoy your ME.10 experience.

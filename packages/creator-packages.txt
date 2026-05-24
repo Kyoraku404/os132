@@ -1,0 +1,21 @@
+# ME.10 Pro - Creator tools
+obs-studio
+krita
+kdenlive
+gimp
+inkscape
+audacity
+ffmpeg
+handbrake
+darktable
+blender
+scribus
+libreoffice-writer
+libreoffice-calc
+libreoffice-impress
+vlc
+mpv
+haruna
+elisa
+dragon
+kamoso

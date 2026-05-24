@@ -1,0 +1,27 @@
+#!/bin/bash
+# ME.10 theme switcher
+THEME="${2:-dark}"
+THEMES_DIR="/usr/share/plasma/look-and-feel"
+case "${1:-apply}" in
+  apply|set)
+    case "$THEME" in
+      "ME Dark"|dark) LAF="org.me10.dark" ;;
+      "ME Light"|light) LAF="org.me10.light" ;;
+      "Cyber Purple"|purple) LAF="org.me10.cyber" ;;
+      "Neon Blue"|blue) LAF="org.me10.neon" ;;
+      "Esports Black"|esports) LAF="org.me10.esports" ;;
+      "Morocco Fusion"|morocco) LAF="org.me10.morocco" ;;
+      "Glass Pro"|glass) LAF="org.me10.glass" ;;
+      *) LAF="org.me10.dark" ;;
+    esac
+    if [[ -d "${THEMES_DIR}/${LAF}" ]]; then
+      lookandfeeltool -a "${THEMES_DIR}/${LAF}" 2>/dev/null || \
+        plasma-apply-lookandfeel -a "${THEMES_DIR}/${LAF}" 2>/dev/null
+      echo "Applied theme: $THEME"
+    else
+      echo "Theme $THEME not found, using ME Dark defaults"
+    fi
+    ;;
+  list) echo "ME Dark ME Light Cyber Purple Neon Blue Esports Black Morocco Fusion Glass Pro" ;;
+  *) echo "Usage: me-theme apply <name> | me-theme list" ;;
+esac

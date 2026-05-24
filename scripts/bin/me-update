@@ -1,0 +1,16 @@
+#!/bin/bash
+case "${1:-check}" in
+  check)
+    apt-get update -qq 2>/dev/null
+    echo "=== APT Updates ==="
+    apt list --upgradable 2>/dev/null | tail -n +2
+    echo ""
+    echo "=== Flatpak Updates ==="
+    flatpak remote-ls --updates 2>/dev/null || echo "No flatpak updates"
+    ;;
+  install|upgrade)
+    pkexec apt-get upgrade -y
+    flatpak update -y 2>/dev/null
+    ;;
+  *) echo "Usage: me-update check|install" ;;
+esac

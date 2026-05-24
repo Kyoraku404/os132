@@ -1,0 +1,18 @@
+#!/bin/bash
+# ME.10 ASCII logo + system info
+cat <<'EOF'
+    ███╗   ███╗███████╗   ██╗ ██████╗ 
+    ████╗ ████║██╔════╝   ██║██╔═══██╗
+    ██╔████╔██║█████╗     ██║██║   ██║
+    ██║╚██╔╝██║██╔══╝     ██║██║   ██║
+    ██║ ╚═╝ ██║███████╗██╗██║╚██████╔╝
+    ╚═╝     ╚═╝╚══════╝╚═╝╚═╝ ╚═════╝ 
+EOF
+echo ""
+echo "  ME.10 Pro · Version 1.0 · Build 2026.05"
+echo "  Created by Mohamed Elbouihi"
+echo ""
+command -v fastfetch >/dev/null && fastfetch --config "$HOME/.config/fastfetch.jsonc" 2>/dev/null
+echo ""
+echo "  Desktop: ME Plasma · Theme: ME Dark"
+echo ""
