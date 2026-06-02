@@ -5,10 +5,18 @@ ME10_SRC="${ME10_SRC:-/opt/me10-src}"
 
 echo "Configuring Calamares installer..."
 
-mkdir -p /etc/calamares /usr/share/calamares/branding/me10
+# Create all destination directories
+mkdir -p /etc/calamares
+mkdir -p /usr/share/calamares/branding/me10
+mkdir -p /usr/share/applications
 
-rsync -a "${ME10_SRC}/iso/calamares/" /etc/calamares/ 2>/dev/null || true
-rsync -a "${ME10_SRC}/iso/calamares/branding/me10/" /usr/share/calamares/branding/me10/ 2>/dev/null || true
+# Copy calamares config if source exists
+if [[ -d "${ME10_SRC}/iso/calamares" ]]; then
+  rsync -a "${ME10_SRC}/iso/calamares/" /etc/calamares/ 2>/dev/null || true
+fi
+if [[ -d "${ME10_SRC}/iso/calamares/branding/me10" ]]; then
+  rsync -a "${ME10_SRC}/iso/calamares/branding/me10/" /usr/share/calamares/branding/me10/ 2>/dev/null || true
+fi
 
 # Main settings pointer
 if [[ -f /etc/calamares/settings.conf ]]; then

@@ -1,21 +1,24 @@
-# ME.10 Pro - Creator tools
-obs-studio
-krita
-kdenlive
-gimp
-inkscape
-audacity
+# ME.10 Pro - Creator tools (Ubuntu 24.04 Noble)
+# Heavy apps moved to docs/post-install-apps.md to keep ISO small
+
+# Media essentials (lightweight)
 ffmpeg
-handbrake
-darktable
-blender
-scribus
-libreoffice-writer
-libreoffice-calc
-libreoffice-impress
 vlc
 mpv
 haruna
 elisa
-dragon
-kamoso
+
+# Heavy apps — install post-install, not on ISO:
+# obs-studio
+# krita
+# kdenlive
+# gimp
+# inkscape
+# audacity
+# blender
+# scribus
+# darktable
+# handbrake
+# libreoffice-writer
+# libreoffice-calc
+# libreoffice-impress

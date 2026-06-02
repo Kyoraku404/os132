@@ -11,7 +11,7 @@
 ```bash
 rfkill list
 sudo rfkill unblock all
-sudo apt update && sudo apt install linux-firmware firmware-realtek
+sudo apt update && sudo apt install linux-firmware
 sudo reboot
 ```
 

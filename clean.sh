@@ -7,14 +7,15 @@ cd "$SCRIPT_DIR"
 
 echo "Cleaning ME.10 build artifacts..."
 
-if mountpoint -q "${SCRIPT_DIR}/build/chroot/proc" 2>/dev/null; then
-  echo "Unmounting chroot..."
-  sudo umount -lf "${SCRIPT_DIR}/build/chroot/run" 2>/dev/null || true
-  sudo umount -lf "${SCRIPT_DIR}/build/chroot/sys" 2>/dev/null || true
-  sudo umount -lf "${SCRIPT_DIR}/build/chroot/proc" 2>/dev/null || true
-  sudo umount -lf "${SCRIPT_DIR}/build/chroot/dev/pts" 2>/dev/null || true
-  sudo umount -lf "${SCRIPT_DIR}/build/chroot/dev" 2>/dev/null || true
-fi
+CHROOT="${SCRIPT_DIR}/build/chroot"
+
+# Unmount all possible chroot bind mounts
+for mp in "${CHROOT}/run" "${CHROOT}/sys/firmware/efi" "${CHROOT}/sys" "${CHROOT}/proc" "${CHROOT}/dev/pts" "${CHROOT}/dev"; do
+  if mountpoint -q "$mp" 2>/dev/null; then
+    echo "  Unmounting ${mp}..."
+    sudo umount -lf "$mp" 2>/dev/null || true
+  fi
+done
 
 rm -rf "${SCRIPT_DIR}/build"
 rm -rf "${SCRIPT_DIR}/dist"

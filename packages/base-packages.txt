@@ -1,6 +1,19 @@
-# ME.10 Pro - Base system packages (Ubuntu 24.04 noble)
-linux-image-generic
-linux-headers-generic
+# ME.10 Pro - Base system packages (Ubuntu 24.04 Noble)
+# Only packages verified in official Noble repos
+
+# Kernel & boot
+linux-generic
+initramfs-tools
+casper
+grub-pc-bin
+grub-efi-amd64-bin
+plymouth
+plymouth-label
+plymouth-themes
+sddm
+memtest86+
+
+# System core
 systemd
 systemd-sysv
 dbus
@@ -14,21 +27,29 @@ e2fsprogs
 dosfstools
 parted
 gdisk
+locales
+keyboard-configuration
+
+# Networking
 network-manager
-network-manager-gnome
 wpasupplicant
 wireless-tools
-firmware-linux
-firmware-linux-nonfree
-firmware-realtek
 bluez
 bluez-obexd
-pulseaudio
+
+# Firmware (Ubuntu packages, not Debian)
+linux-firmware
+intel-microcode
+amd64-microcode
+
+# Audio (PipeWire stack — no pulseaudio to avoid conflict)
 pipewire
 pipewire-pulse
 pipewire-audio
 alsa-utils
 pavucontrol
+
+# Tools
 openssh-client
 curl
 wget
@@ -41,39 +62,29 @@ pciutils
 usbutils
 lshw
 inxi
-fastfetch
 zsh
-zram-tools
-preload
-fstrim
+rsync
+unzip
+zip
+p7zip-full
+flatpak
+
+# Security
 apparmor
 apparmor-utils
 ufw
 clamav
 clamav-daemon
-flatpak
+
+# Desktop integration
 xdg-desktop-portal
 xdg-desktop-portal-kde
 polkit-kde-agent-1
 packagekit
 packagekit-tools
 plocate
-rsync
-unzip
-zip
-p7zip-full
 file-roller
-timeshift
-grub-pc-bin
-grub-efi-amd64-bin
-plymouth
-plymouth-label
-plymouth-themes
-sddm
-casper
-discover
+
+# Boot helpers
 laptop-detect
 os-prober
-memtest86+
-intel-microcode
-amd64-microcode

@@ -62,7 +62,7 @@ sudo reboot
 
 ### Wi-Fi firmware
 
-Most firmware is preinstalled via `firmware-linux-nonfree`. If Wi-Fi fails, connect via Ethernet and run:
+Most firmware is preinstalled via `linux-firmware`. If Wi-Fi fails, connect via Ethernet and run:
 
 ```bash
 sudo apt install linux-firmware

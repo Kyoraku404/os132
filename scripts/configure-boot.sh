@@ -5,9 +5,12 @@ ME10_SRC="${ME10_SRC:-/opt/me10-src}"
 
 echo "Configuring ME.10 boot experience..."
 
-# GRUB theme
-mkdir -p /boot/grub/themes/me10
-rsync -a "${ME10_SRC}/themes/grub/" /boot/grub/themes/me10/
+# GRUB theme — only copy if source exists
+GRUB_THEME_SRC="${ME10_SRC}/themes/grub"
+if [[ -d "$GRUB_THEME_SRC" ]]; then
+  mkdir -p /boot/grub/themes/me10
+  rsync -a "${GRUB_THEME_SRC}/" /boot/grub/themes/me10/
+fi
 
 cat > /etc/default/grub <<'EOF'
 GRUB_DEFAULT=0

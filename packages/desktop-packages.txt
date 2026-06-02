@@ -1,4 +1,7 @@
-# ME.10 Pro - KDE Plasma desktop
+# ME.10 Pro - KDE Plasma desktop (Ubuntu 24.04 Noble)
+
+# KDE Plasma core
+kde-plasma-desktop
 plasma-desktop
 plasma-workspace
 plasma-nm
@@ -8,58 +11,70 @@ plasma-systemmonitor
 plasma-firewall
 plasma-vault
 plasma-thunderbolt
+plasma-widgets-addons
+plasma-browser-integration
+
+# Window manager
 kwin-wayland
 kwin-x11
-wayland
 xwayland
+
+# Display server (X11 default for live ISO VM compat)
+xorg
+xserver-xorg
+xserver-xorg-video-vmware
+xserver-xorg-input-all
+mesa-utils
+
+# Login manager
 sddm
+
+# KDE applications
 dolphin
 dolphin-plugins
 konsole
 kate
 gwenview
-spectacle
+kde-spectacle
 ark
 kinfocenter
 systemsettings
 kde-config-gtk-style
 kde-config-sddm
-kde-config-plymouth
-kde-config-updates
-kde-config-flatpak
 kdeconnect
 bluedevil
 powerdevil
 milou
-krunner
-plasma-widgets-addons
-plasma-browser-integration
+kscreen
+kmenuedit
+
+# Theming
 breeze
-breeze-gtk
+breeze-gtk-theme
 breeze-cursor-theme
 qt6-wayland
 qt6-image-formats-plugins
-qt6-svg-plugins
+
+# Fonts
 fonts-inter
 fonts-jetbrains-mono
 fonts-noto
 fonts-noto-color-emoji
 fontconfig
-fontconfig-config
+
+# Desktop utilities
 xdg-user-dirs
 xdg-user-dirs-gtk
 gnome-keyring
-libsecret-0-2
 kwalletmanager
-kwallet-pam
+pam-kwallet-init
 pinentry-qt
+
+# Browser
 firefox
-chromium
-gammastep
-kscreen
-kmenuedit
-python3
-python3-pip
-python3-pyqt6
+
+# Installer
 calamares
-calamares-settings-ubuntu
+
+# Discover (KDE software center)
+plasma-discover

@@ -1,20 +1,14 @@
-# ME.10 Pro - Developer tools
-# codium/code: optional, install from ME Store
+# ME.10 Pro - Developer tools (Ubuntu 24.04 Noble)
+# Heavy tools (Docker, QEMU, Node.js) in docs/post-install-apps.md
+
+python3
+python3-pip
+python3-pyqt6
+python3-dev
+python3-venv
 build-essential
 cmake
 ninja-build
 pkg-config
-python3-dev
-python3-venv
-python3-pip
-nodejs
-npm
-docker.io
-docker-compose
-qemu-kvm
-virt-manager
 git-lfs
-gh
 shellcheck
-starship
-neofetch
