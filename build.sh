@@ -161,8 +161,10 @@ done
 
 # Ensure critical boot packages are installed (must not fail)
 echo "=== Ensuring critical boot packages ==="
-apt-get install -y linux-generic initramfs-tools casper || \
-  die "FATAL: Critical boot packages failed to install"
+if ! apt-get install -y linux-generic initramfs-tools casper; then
+  echo "FATAL: Critical boot packages failed to install" >&2
+  exit 1
+fi
 
 # Run depmod for installed kernel
 KVER=$(ls /lib/modules/ | sort -V | tail -n 1)
@@ -188,19 +190,23 @@ verify_chroot() {
   local errors=0
 
   # Check kernel
-  if ! ls "${CHROOT}"/boot/vmlinuz-* >/dev/null 2>&1; then
+  local found_vmlinuz
+  found_vmlinuz=$(find "${CHROOT}/boot" -maxdepth 1 -name "vmlinuz-*" -type f 2>/dev/null | head -1)
+  if [[ -z "$found_vmlinuz" ]]; then
     warn "No vmlinuz found in chroot /boot/"
     errors=$((errors + 1))
   else
-    log "  vmlinuz: $(ls ${CHROOT}/boot/vmlinuz-* | head -1)"
+    log "  vmlinuz: $found_vmlinuz"
   fi
 
   # Check initrd
-  if ! ls "${CHROOT}"/boot/initrd.img-* >/dev/null 2>&1; then
+  local found_initrd
+  found_initrd=$(find "${CHROOT}/boot" -maxdepth 1 -name "initrd.img-*" -type f 2>/dev/null | head -1)
+  if [[ -z "$found_initrd" ]]; then
     warn "No initrd.img found in chroot /boot/"
     errors=$((errors + 1))
   else
-    log "  initrd:  $(ls ${CHROOT}/boot/initrd.img-* | head -1)"
+    log "  initrd:  $found_initrd"
   fi
 
   # Check casper is installed

@@ -4,7 +4,7 @@
 set -euo pipefail
 
 STATE_FILE="/var/lib/me10/gaming-mode"
-GAMEMODE_CONF="/etc/gamemode/gamemode.ini"
+
 
 save_original() {
   mkdir -p /var/lib/me10
@@ -33,8 +33,11 @@ gaming_on() {
 }
 
 gaming_off() {
-  [[ -f "${STATE_FILE}.swappiness" ]] && \
-    sysctl -w "vm.swappiness=$(cat "${STATE_FILE}.swappiness")" 2>/dev/null || sysctl -w vm.swappiness=10
+  if [[ -f "${STATE_FILE}.swappiness" ]]; then
+    sysctl -w "vm.swappiness=$(cat "${STATE_FILE}.swappiness")" 2>/dev/null || true
+  else
+    sysctl -w vm.swappiness=10 2>/dev/null || true
+  fi
   if command -v cpupower &>/dev/null; then
     cpupower frequency-set -g schedutil 2>/dev/null || true
   else

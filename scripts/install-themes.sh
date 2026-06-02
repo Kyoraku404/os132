@@ -15,7 +15,9 @@ mkdir -p /usr/share/Kvantum
 mkdir -p /usr/share/sounds/ME-Sounds
 mkdir -p /etc/skel/.local/share
 
-rsync -a "${ME10_SRC}/themes/plasma/" /usr/share/ 2>/dev/null || true
+if [[ -d "${ME10_SRC}/themes/plasma" ]]; then
+  rsync -a "${ME10_SRC}/themes/plasma/" /usr/share/ 2>/dev/null || true
+fi
 
 # Clone ME Dark look-and-feel for variant theme names
 LAF_BASE="/usr/share/plasma/look-and-feel/org.me10.dark"
@@ -43,7 +45,8 @@ fi
 
 # Kvantum if present
 if [[ -d /usr/share/Kvantum/ME-Dark ]]; then
-  echo "[General]\ntheme=ME-Dark" > /etc/xdg/Kvantum/kvantum.kvconfig 2>/dev/null || true
+  mkdir -p /etc/xdg/Kvantum
+  printf '[General]\ntheme=ME-Dark\n' > /etc/xdg/Kvantum/kvantum.kvconfig 2>/dev/null || true
 fi
 
 echo "ME.10 themes installed."

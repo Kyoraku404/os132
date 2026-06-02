@@ -9,7 +9,9 @@ INSTALL_ROOT="/opt/me10"
 mkdir -p "${INSTALL_ROOT}/apps" "${INSTALL_ROOT}/bin" "${INSTALL_ROOT}/lib"
 
 # Copy app sources
-rsync -a "${ME10_SRC}/apps/" "${INSTALL_ROOT}/apps/"
+if [[ -d "${ME10_SRC}/apps" ]]; then
+  rsync -a "${ME10_SRC}/apps/" "${INSTALL_ROOT}/apps/"
+fi
 
 # Python shared library path
 cat > "${INSTALL_ROOT}/apps/me-common.pth" <<EOF

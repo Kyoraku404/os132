@@ -14,7 +14,7 @@ mkdir -p /etc/me10
 mkdir -p /var/lib/me10
 
 # Install local deb packages if any
-if ls "${ME10_SRC}/iso/debs/"*.deb 2>/dev/null; then
+if find "${ME10_SRC}/iso/debs/" -maxdepth 1 -name '*.deb' 2>/dev/null | grep -q .; then
   dpkg -i "${ME10_SRC}/iso/debs/"*.deb || apt-get -f install -y -qq
 fi
 
@@ -72,7 +72,7 @@ VERSION="1.0"
 VERSION_ID="1.0"
 PRETTY_NAME="ME.10 Pro 1.0 (2026.05)"
 ID=me10
-ID_LIKE=ubuntu debian
+ID_LIKE="ubuntu debian"
 HOME_URL="https://me10.os"
 SUPPORT_URL="https://me10.os/support"
 BUG_REPORT_URL="https://me10.os/bugs"
